@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio</title>
+    <link rel="stylesheet" href="../css/estilo.css">
+
+</head>
+    <script src="../javaScript/script.js"></script>
+
+<body>
+
+<header>
+    <h1>Portafolio personal</h1>
+
+    <nav>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#formacion">Formación</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#estudios">Estudios</a>
+    </nav>
+
+    <button id="btnTema">Cambiar tema</button>
+</header>
+
+<main>
+
+    <section class="presentacion">
+        <img src="../img/foto.jpeg" alt="img">
+
+        <article id="sobre-mi" class="sobre_mi">
+            <h2>Sobre mí</h2>
+
+            <a href="https://www.linkedin.com/in/f%C3%A1tima-zahra-yaagoub-491a53388/" target="_blank">
+                Ver mi LinkedIn
+            </a>
+
+            <p>
+                Soy Fatima Zahra Yaagoub, tengo 20 años y actualmente soy alumna de 1.º de Desarrollo de Aplicaciones Multiplataforma,
+                un Grado Superior relacionado con el mundo de la informática y la programación.
+                Me gusta el desarrollo de aplicaciones porque me permite crear soluciones útiles, aprender nuevas tecnologías
+                y transformar ideas en proyectos reales.
+            </p>
+
+            <p>
+                Me considero una persona creativa, con ganas de aprender, mejorar cada día y descubrir nuevas formas de resolver problemas.
+                Durante este primer año estoy adquiriendo conocimientos sobre programación, bases de datos, entornos de desarrollo,
+                sistemas informáticos y diseño de aplicaciones.
+            </p>
+        </article>
+    </section>
+
+    <article id="formacion" class="formacion">
+        <h2>Formación</h2>
+
+        <ol>
+            <li>
+                <strong>IES VALDEHIERRO</strong><br>
+                Educación Secundaria Obligatoria - Madridejos<br>
+                09/2021 - 07/2023
+            </li>
+
+            <li>
+                <strong>IES CONSABURUM</strong><br>
+                Bachillerato - Consuegra<br>
+                09/2023 - 07/2025
+            </li>
+
+            <li>
+                <strong>IES JUAN BOSCO</strong><br>
+                Grado Superior en Desarrollo de Aplicaciones Multiplataforma - Alcázar de San Juan<br>
+                09/2025 - presente
+            </li>
+        </ol>
+    </article>
+
+    <section id="proyectos">
+        <h2>Proyectos</h2>
+
+        <article class="proyectos">
+            <div class="proyecto_div">
+                <h3>Página web estática con HTML y CSS</h3>
+                <p>Creación de una página web sencilla utilizando HTML y CSS.</p>
+            </div>
+
+            <div class="proyecto_div">
+                <h3>Aplicación de gestión básica en Java</h3>
+                <p>Desarrollo de una aplicación básica en Java aplicando lógica de programación y clases.</p>
+            </div>
+
+            <div class="proyecto_div">
+                <h3>Base de datos relacional con MariaDB</h3>
+                <p>Diseño y gestión de una base de datos con tablas relacionadas y consultas básicas.</p>
+            </div>
+        </article>
+    </section>
+
+    <article class="idiomas">
+        <h2>Idiomas</h2>
+
+        <ul>
+            <li>Amazigh: nativo</li>
+            <li>Árabe: nativo</li>
+            <li>Español: avanzado</li>
+            <li>Francés: intermedio</li>
+            <li>Inglés: básico</li>
+        </ul>
+    </article>
+
+    <article class="habilidades">
+        <h2>Habilidades</h2>
+
+        <ul>
+            <li>Programación en Java</li>
+            <li>Desarrollo web con HTML y CSS</li>
+            <li>Base de datos con MariaDB</li>
+            <li>Lógica de programación</li>
+            <li>Manejo de Visual Studio Code</li>
+            <li>Responsable y organizada</li>
+            <li>Motivación por aprender</li>
+        </ul>
+    </article>
+
+    <section id="estudios" class="estudios">
+        <h2>Agregar nuevos estudios</h2>
+
+        <div class="formulario-estudios">
+            <input type="text" id="nombreEstudio" placeholder="Nombre del estudio">
+            <input type="text" id="centroEstudio" placeholder="Centro">
+            <input type="text" id="fechaEstudio" placeholder="Fecha">
+            <button id="btnAgregarEstudio">Agregar estudio</button>
+        </div>
+    </section>
+
+    <section id="github" class="github">
+    <h2>Repositorios de GitHub</h2>
+    <div id="listaRepositorios" class="lista-repositorios"></div>
+
+</section>
+
+
+</main>
+
+<footer>
+    <p id="copyright"></p>
+
+    <div class="redes">
+        <a href="https://github.com/" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+        <a href="https://x.com/" target="_blank">X</a>
+    </div>
+</footer>
+</body>
+</html>

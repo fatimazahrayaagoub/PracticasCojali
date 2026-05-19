@@ -1,0 +1,299 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fffaf0;
+    color: #2b2b2b;
+}
+
+/* HEADER */
+header {
+    background-color: #a5c8ca;
+    padding: 20px;
+    position: relative;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 15px 0;
+    color: #2c343a;
+}
+
+/* MENÚ CON FLEX */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #2c343a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* BOTÓN ARRIBA DERECHA */
+#btnTema {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background-color: #586875;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#btnTema:hover {
+    background-color: #2c343a;
+}
+
+/* CONTENIDO GENERAL */
+main {
+    width: 90%;
+    margin: auto;
+}
+
+/* FLEX */
+.presentacion {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.presentacion img {
+    width: 200px;
+    border-radius: 10px;
+}
+
+article,
+section {
+    margin-bottom: 35px;
+}
+
+h2 {
+    color: #586875;
+    border-bottom: 2px solid #a5c8ca;
+    padding-bottom: 5px;
+}
+
+.sobre_mi,
+.formacion,
+.idiomas,
+.habilidades,
+.estudios {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* PROYECTOS CON FLEX */
+.proyectos {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.proyecto_div {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 220px;
+}
+
+/* FORMULARIO ESTUDIOS CON FLEX */
+.formulario-estudios {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.formulario-estudios input {
+    padding: 10px;
+    flex: 1;
+    min-width: 180px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.formulario-estudios button {
+    background-color: #586875;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* ESTUDIOS CREADOS CON GRID */
+.lista-estudios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.estudio-card {
+    background-color: #f6eddc;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.estudio-card h3 {
+    margin-top: 0;
+}
+
+/* FOOTER */
+footer {
+    background-color: #2c343a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.redes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.redes a {
+    color: white;
+    text-decoration: none;
+}
+
+.redes a:hover {
+    text-decoration: underline;
+}
+
+/* TEMA OSCURO */
+body.tema-oscuro {
+    background-color: #1f1f1f;
+    color: white;
+}
+
+body.tema-oscuro header {
+    background-color: #2c343a;
+}
+
+body.tema-oscuro header h1,
+body.tema-oscuro nav a {
+    color: white;
+}
+
+body.tema-oscuro .sobre_mi,
+body.tema-oscuro .formacion,
+body.tema-oscuro .idiomas,
+body.tema-oscuro .habilidades,
+body.tema-oscuro .estudios,
+body.tema-oscuro .proyecto_div {
+    background-color: #333;
+}
+
+body.tema-oscuro .estudio-card {
+    background-color: #444;
+}
+
+body.tema-oscuro h2 {
+    color: #a5c8ca;
+}
+
+/* github */
+
+.github {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.lista-repositorios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.repo-card {
+    background-color: #f6eddc;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.repo-card h3 {
+    margin-top: 0;
+    color: #2c343a;
+}
+
+.repo-card a {
+    color: #586875;
+    font-weight: bold;
+}
+
+body.tema-oscuro .github {
+    background-color: #333;
+}
+
+body.tema-oscuro .repo-card {
+    background-color: #444;
+    color: white;
+}
+
+body.tema-oscuro .repo-card h3 {
+    color: white;
+}
+
+body.tema-oscuro .repo-card a {
+    color: #a5c8ca;
+}
+
+@media (max-width: 768px) {
+    .lista-repositorios {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    header {
+        padding-top: 70px;
+    }
+
+    #btnTema {
+        top: 15px;
+        right: 15px;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    .presentacion {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .presentacion img {
+        width: 200px;
+    }
+
+    .proyectos {
+        flex-direction: column;
+    }
+
+    .lista-estudios {
+        grid-template-columns: 1fr;
+    }
+}
